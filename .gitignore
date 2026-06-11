@@ -1,0 +1,111 @@
+# ===== Python 编译缓存 / Bytecode =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ===== 虚拟环境 / Virtual environments =====
+venv/
+.venv/
+env/
+.virtualenv/
+ENV/
+env.bak/
+
+# ===== 包管理 / Package management =====
+*.egg
+*.egg-info/
+*.eggs/
+dist/
+build/
+eggs/
+sdist/
+wheelhouse/
+*.whl
+pip-wheel-metadata/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ===== 测试 / Testing =====
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# ===== 类型检查 / Type checking =====
+.mypy_cache/
+.pyre/
+.pytype/
+.dmypy.json
+
+# ===== Jupyter Notebook =====
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ===== IDE / 编辑器 =====
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ===== 环境变量 / Environment =====
+.env
+.env.*
+!.env.example
+*.local
+
+# ===== 日志 / Logs =====
+*.log
+logs/
+
+# ===== 数据库 / Database =====
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== 操作系统 / OS files =====
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===== 临时文件 / Temp files =====
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+*.temp
+
+# ===== 核心转储 / Core dumps =====
+core
+core.*
+
+# ===== 压缩包 / Archives =====
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ===== 配置文件 / Config =====
+*.cfg
+!setup.cfg
+!tox.ini
